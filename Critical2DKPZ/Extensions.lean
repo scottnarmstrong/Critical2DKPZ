@@ -354,6 +354,6 @@ public import Critical2DKPZ.Extensions.Skewness.TwoCrossing
 
 The extension library proves strict skewness, response to the initial condition,
 Brownian motion across scales and the finite-dimensional Gaussian free field
-tangent (Theorems A–D of Scott Armstrong's note, *Four results on the critical
+tangent (Theorems A–D of the note *Four results on the critical
 2D KPZ process*). This root imports all extension modules.
 -/

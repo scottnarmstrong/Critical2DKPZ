@@ -47,7 +47,6 @@ references:
   - type: manuscript
     title: "Four results on the critical 2D KPZ process"
     year: 2026
-    notes: "Included as docs/four-results.pdf."
+    notes: "Included as docs/four-results.pdf. Written by AI agents, directed by Scott Armstrong."
     authors:
-      - family-names: Armstrong
-        given-names: Scott
+      - name: "AI agents"

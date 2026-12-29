@@ -23,7 +23,7 @@ project:
     and its pairing with each nonnegative test function has a law of Ehrhard
     type (Proposition 3.8). It also proves strict skewness, twice differentiable
     response to initial data, Brownian motion across scales and the
-    finite-dimensional GFF tangent (Theorems A–D of Scott Armstrong’s note).
+    finite-dimensional GFF tangent (Theorems A–D of docs/four-results.pdf).
     The parameter theta is fixed. Built on Mathlib.
     All proofs use only Lean's standard axioms.
   authors:
@@ -65,7 +65,7 @@ sources:
     author_endorsement: "not-contacted"
   - title: "Four results on the critical 2D KPZ process"
     authors:
-      - "Scott Armstrong"
+      - "AI agents"
     year: 2026
     type: "paper"
     location: "docs/four-results.pdf"
@@ -74,7 +74,8 @@ sources:
       Theorems A–D: strict skewness, response to the initial condition,
       Brownian motion across scales and the finite-dimensional GFF tangent.
       All are proved at fixed parameters.
-    author_endorsement: "participated"
+      The note was written by AI agents, directed by Scott Armstrong.
+    author_endorsement: "n/a"
   - title: "The Parisi formula has a unique minimizer"
     authors:
       - "Antonio Auffinger"
@@ -413,7 +414,7 @@ status:
     (Lemma B.2), the log-normality of small-scale SHF averages (Theorem 8.1),
     the symmetries, time reversal and continuity of the SHF, and the joint
     convergence of the regularized fields (Theorem 5.1); and Theorems A–D of
-    Scott Armstrong's note: strict skewness, response to the initial condition,
+    the note: strict skewness, response to the initial condition,
     Brownian motion across scales and the finite-dimensional GFF tangent.
     All statements concern the paper's model: Gaussian disorder, the planar
     simple random walk and the paper's critical tuning; no universality over
@@ -565,7 +566,7 @@ alignment:
 acknowledgements: >-
   Built on Lean 4, Mathlib, Lake, leanprover/comparator and NanoDa. The statement of each result follows the
   paper of Berger, Caravenna, Clark, Dunlap, Gu, Liu, Nakajima, Sun, Tsai, Xie
-  and Zygouras, Scott Armstrong’s note, and the papers they cite.
+  and Zygouras, the note in docs/four-results.pdf, and the papers they cite.
   Scott Armstrong was supported by the European Research Council (ERC) under
   the European Union's Horizon Europe research and innovation programme,
   grant agreement No. 101200828.

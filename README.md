@@ -81,7 +81,8 @@ These are:
   $\varepsilon\downarrow0$. This is the whole-plane GFF on zero-integral tests, with covariance kernel $-\log|u-v|$; the
   Gaussian may be degenerate.
 
-These are written in a note, [*Four results on the critical 2D KPZ process*](docs/four-results.pdf).
+These are written in a note, [*Four results on the critical 2D KPZ process*](docs/four-results.pdf). It was written by AI
+agents, directed by Scott Armstrong, and it is not signed.
 
 ## Results from other papers
 
@@ -197,7 +198,7 @@ places where the Lean statements differ from the printed ones, are listed per so
 - [The 26 statements](docs/main-results.md): each statement, with its hypotheses and a link to its Lean statement.
 - [Paper-to-Lean correspondence](docs/correspondence.md): every numbered result of the paper and the note, with its Lean
   counterpart, or a note that it is not formalized separately.
-- [Four further results](docs/four-results.pdf): Scott Armstrong’s note containing Theorems A–D.
+- [Four further results](docs/four-results.pdf): the note containing Theorems A–D.
 - [Input papers](docs/inputs/README.md): which results of other papers are formalized, and how.
 - [Errata and deviations](docs/ERRATA-AND-DEVIATIONS.md): errors found in the papers, and differences between the
   printed and the formalized statements.
@@ -217,6 +218,6 @@ Institute School of Mathematics, Computing, and Data Science, New York Universit
 European Research Council (ERC) under the European Union's Horizon Europe research and innovation programme, grant
 agreement No. 101200828.
 
-To cite this formalization, use [CITATION.cff](CITATION.cff), together with the paper and Scott Armstrong, *Four results
-on the critical 2D KPZ process*, 2026, included as [docs/four-results.pdf](docs/four-results.pdf). The Lean code is
-licensed under the Apache License 2.0; see [LICENSE](LICENSE).
+To cite this formalization, use [CITATION.cff](CITATION.cff), together with the paper and the note *Four results on the
+critical 2D KPZ process*, 2026, by AI agents, directed by Scott Armstrong, included as
+[docs/four-results.pdf](docs/four-results.pdf). The Lean code is licensed under the Apache License 2.0; see [LICENSE](LICENSE).

@@ -450,7 +450,7 @@ each linked to its entry; `—` means that no such entry is recorded.
 
 ## Four results on the critical 2D KPZ process
 
-**Source.** Scott Armstrong, [*Four results on the critical 2D KPZ process*](four-results.pdf), 2026. Numbers and pages in the following tables refer to this note. Its 24 numbered theorems, propositions, lemmas and corollary have individual rows. The original paper's inventory above is unchanged. Theorems A–D are proved. Supporting results retain any explicit hypotheses described in their rows.
+**Source.** [*Four results on the critical 2D KPZ process*](four-results.pdf), 2026, by AI agents, directed by Scott Armstrong. Numbers and pages in the following tables refer to this note. Its 24 numbered theorems, propositions, lemmas and corollary have individual rows. The original paper's inventory above is unchanged. Theorems A–D are proved. Supporting results retain any explicit hypotheses described in their rows.
 
 | Note number / label | Lean declarations | Status | Errata and deviations |
 |---|---|---|---|

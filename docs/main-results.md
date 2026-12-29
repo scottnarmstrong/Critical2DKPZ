@@ -3,7 +3,7 @@
 This page lists the 26 Lean statements in this repository: 22 for *The Critical 2D KPZ Process* (Berger,
 Caravenna, Clark, Dunlap, Gu, Liu, Nakajima, Sun, Tsai, Xie and Zygouras), comprising the main conclusions about the critical SHF
 and the critical KPZ process (items 1 to 10), followed by selected supporting results from the paper and from the
-literature (items 11 to 22), and four further results from Scott Armstrong’s [*Four results on the critical 2D KPZ process*](four-results.pdf) (items 23 to 26). All 26 statements are proved. Each link opens the file with the exact Lean statement; the definitions it uses are in
+literature (items 11 to 22), and four further results from the note [*Four results on the critical 2D KPZ process*](four-results.pdf) (items 23 to 26). All 26 statements are proved. Each link opens the file with the exact Lean statement; the definitions it uses are in
 [`Critical2DKPZ/Definitions`](../Critical2DKPZ/Definitions/). For items 1–22, theorem and page numbers refer to
 [arXiv:2610.31614v1](https://arxiv.org/abs/2610.31614v1).
 

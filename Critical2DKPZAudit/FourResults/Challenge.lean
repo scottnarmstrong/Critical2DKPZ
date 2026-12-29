@@ -35,7 +35,7 @@ public import Mathlib.MeasureTheory.Measure.LevyConvergence
 
 /-! # Four results on the critical 2D KPZ process
 
-Theorems A–D of Scott Armstrong's note give strict skewness, twice differentiable
+Theorems A–D of `docs/four-results.pdf` give strict skewness, twice differentiable
 response to the initial condition, Brownian motion across scales, and a Gaussian
 free field tangent. All notions used below are defined here using only Mathlib.
 The four theorem proofs are the intentional comparison placeholders.

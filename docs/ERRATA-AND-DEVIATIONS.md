@@ -44,7 +44,7 @@ Locations refer to the versions below; “PDF page” counts pages in that versi
 | Source | Citation | Pinned version |
 |---|---|---|
 | **[KPZ]** | Berger, Caravenna, Clark, Dunlap, Gu, Liu, Nakajima, Sun, Tsai, Xie, Zygouras, *The Critical 2D KPZ Process* | arXiv:2610.31614v1 (22 Oct 2026); TeX source `2D-KPZ.tex`, sha256 `2cec6f6e7a0342615837c3892d197541638476ae4a4907856d1a0d84216b0e86`; PDF of 84 pages dated 23 October 2026 |
-| [Note] | Scott Armstrong, *Four results on the critical 2D KPZ process*, 2026 | [Included PDF](four-results.pdf); numbering and PDF pages refer to this copy |
+| [Note] | AI agents, *Four results on the critical 2D KPZ process*, 2026, directed by Scott Armstrong | [Included PDF](four-results.pdf); numbering and PDF pages refer to this copy |
 | [Tsai24] | L.-C. Tsai, *Stochastic heat flow by moments* | arXiv:2410.14657v3 (16 Mar 2026), the version cited by [KPZ] |
 | [GQT21] | Y. Gu, J. Quastel, L.-C. Tsai, *Moments of the 2D SHE at criticality*, Probab. Math. Phys. 2 (2021) | arXiv:1905.11310v2 |
 | [ST25] | S. Surendranath, L.-C. Tsai, *Two-dimensional delta Bose gas in a weighted space*, Electron. Commun. Probab. 30 (2025) | arXiv:2410.16550v2 |
